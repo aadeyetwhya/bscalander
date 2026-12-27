@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BS Calendar — Nepali Patro · नेपाली पात्रो</title>
+<meta name="description" content="Free Nepali calendar (Bikram Sambat 1970–2100) with AD dates, tithi, panchanga, holidays, BS↔AD date conversion, Hijri, Nepal Sambat, adhik masa and lunar eclipses. Works offline in your browser.">
+<meta property="og:title" content="BS Calendar — Nepali Patro">
+<meta property="og:description" content="Nepali calendar with tithi, panchanga, holidays and date conversion. No sign-up, no tracking.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#calendar" class="mark" id="brand">BS Calendar</a>
+  <nav id="tabs" aria-label="Sections"></nav>
+  <button id="gear" class="gear" aria-label="Settings" aria-expanded="false">⚙</button>
+</header>
+
+<aside id="settings" class="settings" hidden></aside>
+
+<main id="view" aria-live="polite"></main>
+
+<footer>
+  <p id="foot"></p>
+</footer>
+
+<noscript><p style="padding:24px">This calendar needs JavaScript. It runs entirely in your browser and sends nothing anywhere.</p></noscript>
+<script src="js/cal.js"></script>
+<script src="js/astro.js"></script>
+<script src="js/data.js"></script>
+<script src="js/panchang.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
